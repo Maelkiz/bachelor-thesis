@@ -1,12 +1,12 @@
 # Bachelor's Thesis
 
-My name is Karl Theodor Ruby, and I am a Software Development student at the IT University of Copenhagen. This repository will contain all code, documentation, and other materials related to my bachelor's thesis, which I will be writing during the spring semester of 2027.
+We are Kasper Jønsson and Karl Theodor Ruby - two Software Development students at the IT University of Copenhagen. This repository will contain all code, documentation, and other materials related to our bachelor's thesis, which we will be writing during the spring semester of 2027.
 
 ## Project Ideas
 
-Over the past six months or so, I have invested hundreds of hours into developing [Create](https://github.com/create-framework/create), a creative coding framework for the Mojo programming language. Consequently, it would be highly motivating for me if the thesis could build upon this work in one way or another. 
+Over the past six months or so, we have invested hundreds of hours into developing [Create](https://github.com/create-framework/create), a creative coding framework for the Mojo programming language. 
 
-I have identified four academic angles, which I would find interesting to pursue, the last of which is more open-ended than the others:
+We want our thesis to build upon this work in one way or another. Therefore, we have identified four academic angles, which would be interesting to pursue, the last of which is more open-ended than the others:
 
 - [Bringing Mojo-Based Creative Coding to the Browser](project-ideas/create-in-the-browser.md)
 
